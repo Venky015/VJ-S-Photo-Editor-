@@ -1,0 +1,6 @@
+{
+  "name": "VJ's Photo editor",
+  "description": "An ultra-clean photo editing and manipulation dashboard featuring drag-and-drop file ingestion, a smart text-prompt command system, local canvas processing, client-side compression/collages, and AI-simulated APIs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,26 @@
+# Netlify Configuration File for Photo Editor & Manipulation Tool
+
+[build]
+  # Tell Netlify where the build output lives (Vite compiles static assets to 'dist')
+  publish = "dist"
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "20"
+
+# Re-route the application's local router `/api/*` endpoints to corresponding Netlify Functions
+[[redirects]]
+  from = "/api/ai-edit"
+  to = "/.netlify/functions/ai-edit"
+  status = 200
+
+[[redirects]]
+  from = "/api/ai-enhance"
+  to = "/.netlify/functions/ai-enhance"
+  status = 200
+
+# Client-Side routing fallback to index.html for React SPA
+[[redirects]]
+  from = "/*"
+  to = "/index.html"
+  status = 200
